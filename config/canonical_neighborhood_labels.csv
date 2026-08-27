@@ -1,0 +1,89 @@
+NEIGHBORHOOD_RESEARCH,NEIGHBORHOOD_RESEARCH_NAME,LABEL_SOURCE_FILE
+1,Carondelet,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+2,Patch,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+3,Holly Hills,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+4,Boulevard Heights,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+5,Bevo Mill,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+6,Princeton Heights,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+7,Southampton,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+8,St. Louis Hills,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+9,Lindenwood Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+10,Ellendale,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+11,Clifton Heights,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+12,The Hill,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+13,Southwest Garden,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+14,North Hampton,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+15,Tower Grove South,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+16,Dutchtown,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+17,Mount Pleasant,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+18,Marine Villa,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+19,Gravois Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+20,Kosciusko,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+21,Soulard,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+22,Benton Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+23,McKinley Heights,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+24,Fox Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+25,Tower Grove East,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+26,Compton Heights,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+27,Shaw,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+28,Botanical Heights,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+29,Tiffany,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+30,Benton Park West,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+31,The Gate District,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+32,Lafayette Square,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+33,Peabody Darst Webbe,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+34,LaSalle Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+35,Downtown,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+36,Downtown West,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+37,Midtown,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+38,Central West End,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+39,Forest Park South East,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+40,Kings Oak,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+41,Cheltenham,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+42,Clayton-Tamm,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+43,Franz Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+44,Hi-Pointe,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+45,Wydown Skinker,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+46,Skinker DeBaliviere,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+47,DeBaliviere Place,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+48,West End,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+49,Visitation Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+50,Wells Goodfellow,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+51,Academy,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+52,Kingsway West,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+53,Fountain Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+54,Lewis Place,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+55,Kingsway East,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+56,Greater Ville,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+57,The Ville,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+58,Vandeventer,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+59,Jeff Vanderlou,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+60,St. Louis Place,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+61,Carr Square,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+62,Columbus Square,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+63,Old North St. Louis,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+64,Near North Riverfront,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+65,Hyde Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+66,College Hill,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+67,Fairground Neighborhood,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+68,O'Fallon,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+69,Penrose,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+70,Mark Twain I-70 Industrial,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+71,Mark Twain,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+72,Walnut Park East,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+73,North Pointe,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+74,Baden,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+75,Riverview,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+76,Walnut Park West,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+77,Covenant Blu-Grand Center,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+78,Hamilton Heights,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+79,North Riverfront,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+80,Carondelet Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+81,Tower Grove Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+82,Forest Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+83,Fairground Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+84,Penrose Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+85,O'Fallon Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+86,Bellefontaine/Calvary Cemetery,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+87,Missouri Botanical Garden,data\reference\geography_versions\neighborhood_current_epsg3857.parquet
+88,Willmore Park,data\reference\geography_versions\neighborhood_current_epsg3857.parquet

@@ -1,0 +1,6 @@
+WINDOW_ID,START_YEAR,END_YEAR,DEFAULT_USE,RECOMMENDED,DESCRIPTION
+FULL_HISTORICAL_CONTEXT,2008,2026,Historical context / presence,True,Retains the entire reconstructed record span. 2008-2012 must be treated as incomplete historical evidence rather than complete population counts.
+BROAD_DESCRIPTIVE,2014,2026,Broad descriptive analysis,True,Broad coverage period. 2014-2016 retain an explicit residual-missingness caveat. 2026 is partial.
+CONSERVATIVE_ANALYTIC,2017,2025,"Rates, comparisons, chronicity, modeling",True,Completed calendar years in the best-supported source-reliability period.
+CONSERVATIVE_CURRENT,2017,2026,Current descriptive analysis,True,Best-supported source period including the partial 2026 current year.
+PREDICTIVE_TRAINING_DEFAULT,2017,2025,Default model training,True,"Avoids severe historical left truncation, transition years, residual recovery gaps, and the incomplete 2026 calendar year."
